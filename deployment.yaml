@@ -1,13 +1,13 @@
 apiVersion: v1
 kind: Namespace
 metadata:
-  name: demo
+  name: demo-ns
 ---
 apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: fit-d
-  namespace: demo
+  namespace: demo-ns
   labels:
     app: fit
 spec:
@@ -39,7 +39,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: flower
-  namespace: demo
+  namespace: demo-ns
   labels:
     app: flower-app
 spec:
@@ -71,7 +71,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: tran
-  namespace: demo
+  namespace: demo-ns
   labels:
     app: tran-app
 spec:
@@ -103,7 +103,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: ey
-  namespace: demo
+  namespace: demo-ns
   labels:
     app: ey-app
 spec:
@@ -135,7 +135,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: flip
-  namespace: demo
+  namespace: demo-ns
   labels:
     app: flip-app
 spec:
