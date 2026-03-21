@@ -2,7 +2,7 @@ apiVersion: gateway.networking.k8s.io/v1
 kind: Gateway
 metadata:
   name: example-gateway
-  namespace: demo
+  namespace: demo-ns
 spec:
   gatewayClassName: kgateway
   listeners:
